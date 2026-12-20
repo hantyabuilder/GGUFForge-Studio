@@ -1,0 +1,6 @@
+{
+  "name": "GGUFForge Multi-Agent Studio & CLI Builder",
+  "description": "Ruang diskusi interaktif multi-agen dengan 5 spesialis AI untuk merancang, mengodekan, mengaudit, dan membangun pipeline model lokal GGUF (llama.cpp, Ollama, dan LM Studio).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
